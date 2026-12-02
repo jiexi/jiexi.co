@@ -3,8 +3,22 @@ interests: "Travel, OneBag, Walking, MBTI, Coffee Brewing, Videography, PC Gamin
 sections:
   - title: Experience
     items:
+      - role: "Staff Software Engineer:"
+        line: "[Consensys](https://consensys.io/) (Remote), 2025 - Present"
       - role: "Senior Software Engineer:"
-        line: "[Fannie Mae](https://www.fanniemae.com/) (Remote), 2020 - Present"
+        line: "[Consensys](https://consensys.io/) (Remote), 2023 - 2025"
+        bullets:
+          - "Contributed to and maintained MetaMask Extension, Mobile, and related products in cross-team and cross-functional contexts."
+          - "Resolved long-lived Chromium webpage lifecycle behaviors breaking MetaMask Extension for years (Page Preloading, Back/Forward Cache)."
+          - "Established and refined new Ethereum EIP, Chain Agnostic CAIP, and MetaMask MIP standards including CAIP-25 and related CAIP Multichain standards."
+          - "Implemented EIP-6963 Multi Injected Provider Discovery into MetaMask."
+          - "Maintained JSON-RPC engine and middleware, wallet <-> dapp connection pipelines/streams, and injected window.ethereum provider."
+          - "Supported transition from single globally selected EVM network to per-dapp selected EVM network."
+          - "Worked on large non-trivial refactors of numerous key controllers/classes to enable Multichain support."
+          - "Owned and drove improvements to dapp connection flows (permissioning system, UI/UX)."
+          - "Led technical implementation of the CAIP Multichain API which provides the underlying handshake and messaging architecture enabling dapps to access Solana, Bitcoin, and Tron accounts and methods on MetaMask."
+      - role: "Senior Software Engineer:"
+        line: "[Fannie Mae](https://www.fanniemae.com/) (Remote), 2020 - 2023"
         bullets:
           - "Developed architecture enabling the creation of understandable, reproducible, and auditable data pipelines using Lambda, Spark, Kubernetes, Terraform, and Airflow."
           - "Wrote robust Scala Spark packages to ingest, geocode, and classify large datasets from several vendors with differing formats/schemas at scale."
