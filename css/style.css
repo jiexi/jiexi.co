@@ -61,6 +61,10 @@ body {
   display: block;
 }
 
+.page-wrapper.show tr.expand {
+  display: table-row;
+}
+
 .page-wrapper .expand-inline {
 	display: none;
 }

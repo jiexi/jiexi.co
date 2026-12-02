@@ -57,6 +57,7 @@ sections:
           - "High Honors, Math Certificate, Science Certificate"
 
   - title: Projects
+    expand: true
     items:
       - role: "Remote Year Participant:"
         line: "[Work Travel Program](https://remoteyear.com), 2017 - 2018"

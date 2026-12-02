@@ -36,7 +36,7 @@
 	<table>
 		<tbody>
 		{{- range hugo.Data.resume.sections }}
-		<tr>
+		<tr{{ if .expand }} class="expand"{{ end }}>
 			<td>
 				<h2>{{ .title }}</h2>
 				{{- if .skills }}
