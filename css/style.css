@@ -1,11 +1,23 @@
 @font-face {
-	font-family: "Century Gothic V1";
-  src: url("./fonts/Century Gothic V1.eot"); /* IE9*/
-  src: url("./fonts/Century Gothic V1.eot?#iefix") format("embedded-opentype"), /* IE6-IE8 */
-  url("./fonts/Century Gothic V1.woff2") format("woff2"), /* chrome、firefox */
-  url("./fonts/Century Gothic V1.woff") format("woff"), /* chrome、firefox */
-  url("./fonts/Century Gothic V1.ttf") format("truetype"), /* chrome、firefox、opera、Safari, Android, iOS 4.2+*/
-  url("./fonts/Century Gothic V1.svg#Century Gothic V1") format("svg"); /* iOS 4.1- */
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 300;
+	font-display: swap;
+	src: url("./fonts/source-sans-3-latin-300-normal.woff2") format("woff2");
+}
+@font-face {
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("./fonts/source-sans-3-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url("./fonts/source-sans-3-latin-700-normal.woff2") format("woff2");
 }
 
 * {
@@ -16,7 +28,7 @@
 /* Containers */
 
 body {
-	font-family: "Century Gothic V1", "Century Gothic", CenturyGothic, AppleGothic, sans-serif;
+	font-family: "Source Sans 3", "Source Sans Pro", sans-serif;
 	line-height: 1.2em;
 	background-color: #f3f3f3;
 	background-image: url(../images/patterns/darkish_squares.png);
@@ -87,7 +99,7 @@ body {
 /* Headers */
 h1, h2, h3 {
   text-transform: uppercase;
-  font-weight: lighter;
+  font-weight: 300;
 }
 
 h1 {
